@@ -1,0 +1,22 @@
+Hello to all. As we develop CPE, we have some news to share!
+
+On 28-01-2021, MLS blocks will no longer be maintained and we will encourage you to switch to CPE blocks on Snap.
+
+==Why we are doing this?==
+For many reasons including:
+* Outdated Engine
+* Slowdowns on many blocks
+* Terrible support of non-latin scripts on some blocks, particularly on coded ones
+* Inability to process certain things
+* Longer load times
+* Improper function of certain blocks
+* Lack of dropdown inputs for custom blocks
+As a result, CPE Blocks was launched not only on a modern BYOB implementation (Snap! 6.2) but also on a faster platform (AGAIN Snap!). Many blocks with similar code have become faster thanks to its faster compilation (Roman Numeral to Number converter became faster).
+
+In addition, many blocks from the MLS Blocks library have been merged into a single ones or have been completely simplified.
+
+Many blocks that have been coded through Squeak have been replaced by native implementations (Such as with and height blocks), have stayed coded albeilt with JS functions (Such as alert block). However, the opposite way that blocks have been re-written in CPE using JS instead of using regular blocks also happened. The case sensitive block was one of the examples because our workaround we did for BYOB 3.1.1 no longer works. Same is true for Uppercase/Lowercase blocks in order to support more languages (Such as Greek or Russian).
+
+Moreover, CPE blocks will give you certain blocks that do not exist in MLS blocks.
+
+As of now, many of the MLS Blocks-powered blocks have been ported to the CPE Blocks library. But because some of them are native to Snap!, those won't be re-added (Such as the Map block for lists) although extensions to them will, however.
