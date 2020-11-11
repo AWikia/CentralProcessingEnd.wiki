@@ -1,6 +1,6 @@
 Hello to all. As we develop CPE, we have some news to share!
 
-On 28-01-2021, MLS blocks will no longer be maintained and we will encourage you to switch to CPE blocks on Snap.
+Starting 11-11-20, MLS blocks will no longer be maintained and we will encourage you to switch to CPE blocks on Snap.
 
 ==Why we are doing this?==
 For many reasons including:
